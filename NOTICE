@@ -1,0 +1,2 @@
+ukrsib.py: протокол обміну з UKRSIB online адаптовано з відкритого коду github.com/zenmoney/ZenPlugins (src/plugins/ukrsibbank), GPL-3.0.
+Оригінальний код © автори ZenPlugins. Зміни: переписано на Python як окремий скрипт, грудень 2026.
